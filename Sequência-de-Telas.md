@@ -1,6 +1,6 @@
 # Protótipo – Sequência de Telas
 
--Tela 1: Passo 1 - Identificação — celular, nome e e-mail
+- Tela 1: Passo 1 - Identificação — celular, nome e e-mail
 
 ![Sequência de Telas](https://github.com/bpsouzax/Projeto-de-Feira/blob/main/Tela%201.png)
 
