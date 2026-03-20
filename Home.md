@@ -6,5 +6,5 @@ Bem-vindo ao Wiki do **Serviço de Feira**.
 
 ## Índice
 - [Sequência de Telas](Sequencia-de-Telas)
-- [Classes Candidatas](Classes-Candidatas)
+   - [Classes Candidatas](Classes-Candidatas)
 
