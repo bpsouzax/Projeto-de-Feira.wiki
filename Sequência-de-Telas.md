@@ -38,4 +38,4 @@
 
 - Tela 10: Passos 22–25 - Confirmação de sucesso com protocolo e dados de entrega
 
-![Sequência de Telas](https://github.com/bpsouzax/Projeto-de-Feira/blob/main/Tela%210.png)
+![Sequência de Telas](https://github.com/bpsouzax/Projeto-de-Feira/blob/main/Tela%2010.png)
