@@ -11,4 +11,5 @@ Bem-vindo ao Wiki do **Serviço de Feira**.
   - Vídeo de apresentação: https://youtu.be/zmedjLG61Qw
 
 ## Entrega 2
+  - [Especificações de Modelo de Domínio] (Especificações-Modelo-Domínio)
   - [Diagrama de Classes](Diagrama-de-Classes)
