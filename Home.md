@@ -9,3 +9,6 @@ Bem-vindo ao Wiki do **Serviço de Feira**.
   - [Sequência de Telas](Sequência-de-Telas)
   - [Classes Candidatas](Classes-Candidatas)
   - Vídeo de apresentação: https://youtu.be/zmedjLG61Qw
+
+## Entrega 2
+  - [Diagrama de Classes](Diagrama-de-Classes)
