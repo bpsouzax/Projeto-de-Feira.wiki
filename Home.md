@@ -15,5 +15,5 @@ Bem-vindo ao Wiki do **Serviço de Feira**.
   - [Diagrama de Classes](Diagrama-de-Classes)
 
 ## Entrega 3
-  - [Diagrama de Sequência](Diagrama-de-Sequência)
+  - [Diagrama de Sequência](Especificações-Modelo-Domínio)
   - [Diagrama de Classes de Projeto](Diagrama-de-Classes-de-Projeto)
