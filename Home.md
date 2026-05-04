@@ -13,3 +13,7 @@ Bem-vindo ao Wiki do **Serviço de Feira**.
 ## Entrega 2
   - [Especificações de Modelo de Domínio](Especificações-Modelo-Domínio)
   - [Diagrama de Classes](Diagrama-de-Classes)
+
+## Entrega 3
+  - [Diagrama de Sequência](Diagrama-de-Sequência)
+  - [Diagrama de Classes de Projeto](Diagrama-de-Classes-de-Projeto)
