@@ -18,5 +18,5 @@ Bem-vindo ao Wiki do **Serviço de Feira**.
   - [Diagrama de Sequência](Especificações-Modelo-Domínio)
   - [Diagrama de Classes de Projeto](Diagrama-de-Classes-de-Projeto)
 
-## Entrega 3
+## Entrega 4
   - [Caso de Uso](Caso-de-Uso)
